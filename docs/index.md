@@ -11,6 +11,15 @@ Turn selected text into a request from the Chrome context menu. Build the extens
 
 </div>
 
+<section class="request-demo" aria-label="Try a shortcut template" hidden>
+  <label for="selection">Try a text selection</label>
+  <input id="selection" type="text" value="Melbourne" maxlength="100" autocomplete="off">
+  <div class="request-line"><b>POST</b> example.org/notes</div>
+  <div class="request-pair"><span>Body template</span><code>Note: {{input}}</code></div>
+  <div class="request-pair"><span>Request preview</span><output for="selection"></output></div>
+  <small>Preview only. Selected text replaces the input placeholder in a plain-text body. No request is sent.</small>
+</section>
+
 ## Start Here
 
 - [Getting Started](getting-started.md) - install, load in Chrome, and run your first shortcut

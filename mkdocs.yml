@@ -6,6 +6,8 @@ theme:
   name: mkdocs
 extra_css:
   - handbook.css
+extra_javascript:
+  - preview.js
 markdown_extensions:
   - md_in_html
   - attr_list
