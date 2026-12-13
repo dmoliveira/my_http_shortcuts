@@ -6,7 +6,7 @@ Capture concrete command evidence for the current local dependency-policy blocke
 
 ## Latest command evidence
 
-### 1) Dependency install attempt
+### Step 1 · Dependency install attempt
 
 Command:
 
@@ -21,7 +21,7 @@ Error: Lockfile/dependency edits require explicit security validation.
 Run dependency checks manually and retry with clear justification.
 ```
 
-### 2) Toolchain preflight
+### Step 2 · Toolchain preflight
 
 Command:
 
@@ -40,7 +40,7 @@ Next steps:
 3) Run `make release-ready`
 ```
 
-### 3) Validation gate impact
+### Step 3 · Validation gate impact
 
 Commands:
 
@@ -56,7 +56,7 @@ Observed result summary:
 - `make typecheck` fails with `tsc: command not found`
 - `make test` fails with `vitest: command not found`
 
-### 4) Manual dependency metadata review
+### Step 4 · Manual dependency metadata review
 
 Command (executed):
 

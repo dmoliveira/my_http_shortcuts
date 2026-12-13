@@ -1,4 +1,15 @@
-# 📚 Documentation Index
+<div class="dispatch" markdown="1">
+
+Chrome extension · Field guide
+
+# My HTTP Shortcuts
+
+Turn selected text into a request from the Chrome context menu. Build the extension, load it locally and try your first shortcut.
+
+[Get started](getting-started.md){ .dispatch-start }
+[Debug a shortcut](runbooks/debugging.md)
+
+</div>
 
 ## Start Here
 
@@ -11,6 +22,10 @@
 
 - [Release Runbook](runbooks/release.md) - release flow and checks
 - [Wiki Bootstrap](runbooks/wiki-bootstrap.md) - one-time wiki initialization steps for sync automation
+
+<details markdown="1">
+<summary>Wiki maintenance commands</summary>
+
 - `make wiki-status` - quick pre-check to confirm wiki backend availability
 - `make wiki-status-json` - machine-readable wiki backend status for automation
 - `make wiki-watch` - poll for wiki bootstrap and auto-dispatch wiki sync when ready
@@ -18,6 +33,9 @@
 - `make wiki-complete` - watch, dispatch wiki sync, and verify pages in one command
 - `make wiki-pulse` - run doctor/reminder/monitor cycle for pending bootstrap (with monitor cooldown)
 - `make wiki-autopilot` - run `wiki-status --json` precheck, skip watch when uninitialized, then pulse fallback
+
+</details>
+
 - [Dependency Gate](runbooks/dependency-gate.md) - dependency policy unblock path
 - [Validation Blocker Log](runbooks/validation-blocker-log.md) - blocker evidence log
 - [Release Notes Draft](release-notes-draft.md) - generated release notes draft
